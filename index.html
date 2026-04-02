@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Resmi | Dinas Pendidikan Jawa Tengah</title>
+    <meta name="description" content="Kumpulan tautan resmi layanan pendidikan Dinas Pendidikan dan Kebudayaan Provinsi Jawa Tengah.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <script shadow>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: {
+                            deep: '#030712',
+                            slate: '#0f172a',
+                            muted: '#1e293b'
+                        },
+                        accent: {
+                            blue: '#38bdf8',
+                            indigo: '#6366f1',
+                            teal: '#14b8a6'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: #030712;
+            color: #f8fafc;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Animated Mesh Gradient Background */
+        .mesh-gradient {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: 
+                radial-gradient(circle at 10% 10%, rgba(30, 41, 59, 1) 0%, transparent 40%),
+                radial-gradient(circle at 90% 10%, rgba(15, 23, 42, 1) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(17, 24, 39, 1) 0%, transparent 60%),
+                radial-gradient(circle at 10% 90%, rgba(30, 27, 75, 1) 0%, transparent 40%),
+                radial-gradient(circle at 90% 90%, rgba(2, 6, 23, 1) 0%, transparent 40%);
+            filter: blur(80px);
+            opacity: 0.6;
+        }
+
+        /* Glassmorphism Card Style */
+        .glass-card {
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: border 0.3s ease, background 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-card:hover {
+            background: rgba(45, 59, 85, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        /* Premium Shimmer Effect */
+        .shimmer {
+            position: absolute;
+            top: -100%;
+            left: -100%;
+            width: 300%;
+            height: 300%;
+            background: linear-gradient(
+                45deg,
+                transparent 45%,
+                rgba(255, 255, 255, 0.03) 48%,
+                rgba(255, 255, 255, 0.08) 50%,
+                rgba(255, 255, 255, 0.03) 52%,
+                transparent 55%
+            );
+            transform: translate(-100%, -100%);
+            transition: transform 0s;
+            pointer-events: none;
+        }
+
+        .glass-card:hover .shimmer {
+            transform: translate(30%, 30%);
+            transition: transform 0.6s ease-out;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #030712; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 10px; }
+
+        /* Profile Glow Animation */
+        .glow-avatar {
+            box-shadow: 0 0 30px rgba(56, 189, 248, 0.2);
+            animation: bounceGlow 4s infinite alternate;
+        }
+        @keyframes bounceGlow {
+            from { box-shadow: 0 0 20px rgba(56, 189, 248, 0.2); transform: translateY(0); }
+            to { box-shadow: 0 0 40px rgba(99, 102, 241, 0.4); transform: translateY(-5px); }
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center py-10 px-4 md:py-20">
+    
+    <div class="mesh-gradient" id="bg-mesh"></div>
+
+    <main class="w-full max-w-xl space-y-12 relative z-10">
+        
+        <!-- HEADER: Profile Section -->
+        <section id="profile-section" class="text-center space-y-6">
+            <!-- Rendered by JS -->
+        </section>
+
+        <!-- SOCIALS: Icon Row (Hard-coded for stability) -->
+        <section id="social-section" class="flex flex-wrap justify-center gap-6 reveal-item">
+            <a href="#" class="group" title="WhatsApp">
+                <div class="w-12 h-12 flex items-center justify-center rounded-2xl glass-card text-white hover:text-emerald-400 transition-all shadow-[0_0_15px_rgba(255,255,255,0.05)]">
+                    <i data-lucide="message-square" class="w-6 h-6"></i>
+                </div>
+            </a>
+            <a href="#" class="group" title="Instagram">
+                <div class="w-12 h-12 flex items-center justify-center rounded-2xl glass-card text-white hover:text-pink-500 transition-all shadow-[0_0_15px_rgba(255,255,255,0.05)]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </div>
+            </a>
+            <a href="#" class="group" title="X (Twitter)">
+                <div class="w-12 h-12 flex items-center justify-center rounded-2xl glass-card text-white hover:text-sky-400 transition-all shadow-[0_0_15px_rgba(255,255,255,0.05)]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 1200 1227" fill="none" class="w-5 h-5"><path d="M714.163 519.284L1160.89 0H1055.03L660.188 458.962L350.545 0H0L468.492 681.821L0 1226.37H105.866L522.443 742.172L849.455 1226.37H1200L714.137 519.284H714.163ZM576.102 679.865L528.627 611.947L149.522 69.3756H312.128L618.232 507.031L665.706 574.948L1055.08 1131.95H892.476L576.102 679.891V679.865Z" fill="currentColor"/></svg>
+                </div>
+            </a>
+            <a href="#" class="group" title="YouTube">
+                <div class="w-12 h-12 flex items-center justify-center rounded-2xl glass-card text-white hover:text-red-500 transition-all shadow-[0_0_15px_rgba(255,255,255,0.05)]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 2-2 69.44 69.44 0 0 1 15 0 2 2 0 0 1 2 2 24.12 24.12 0 0 1 0 10 2 2 0 0 1-2 2 69.44 69.44 0 0 1-15 0 2 2 0 0 1-2-2z"/><polyline points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                </div>
+            </a>
+            <a href="#" class="group" title="Website">
+                <div class="w-12 h-12 flex items-center justify-center rounded-2xl glass-card text-white hover:text-sky-400 transition-all shadow-[0_0_15px_rgba(255,255,255,0.05)]">
+                    <i data-lucide="globe" class="w-6 h-6"></i>
+                </div>
+            </a>
+        </section>
+
+        <!-- LINKS: Service List -->
+        <section id="links-container" class="space-y-4">
+            <!-- Rendered by JS -->
+        </section>
+
+        <!-- FOOTER: Credits -->
+        <footer id="footer-section" class="text-center pt-12 pb-8">
+            <!-- Rendered by JS -->
+        </footer>
+
+    </main>
+
+    <!-- ==========================================
+         CONFIGURATION: CHANGE YOUR LINKS HERE
+         ========================================== -->
+    <script>
+        const CONFIG = {
+            profile: {
+                name: "Dinas Pendidikan Jawa Tengah",
+                username: "@disdikjateng",
+                bio: "✨ Halo Brodis Dikbud ✨",
+                logoIcon: "graduation-cap", // Lucide icon name
+                logoImage: "logo.png" // Put image URL here if you have one, e.g. "logo.png"
+            },
+            
+            // Social Media Icons
+            socials: [
+                { id: 'whatsapp', url: 'https://wa.me/628112663000', color: 'hover:text-emerald-400', icon: 'message-square' },
+                { id: 'instagram', url: 'https://www.instagram.com/pdkjateng/', color: 'hover:text-pink-500', isSvg: true, svg: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>' },
+                { id: 'twitter', url: 'https://twitter.com/pdkjateng', color: 'hover:text-white', isSvg: true, svg: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 1200 1227" fill="none" class="w-5 h-5"><path d="M714.163 519.284L1160.89 0H1055.03L660.188 458.962L350.545 0H0L468.492 681.821L0 1226.37H105.866L522.443 742.172L849.455 1226.37H1200L714.137 519.284H714.163ZM576.102 679.865L528.627 611.947L149.522 69.3756H312.128L618.232 507.031L665.706 574.948L1055.08 1131.95H892.476L576.102 679.891V679.865Z" fill="currentColor"/></svg>' },
+                { id: 'youtube', url: 'https://www.youtube.com/@disdikbudprovjateng8215', color: 'hover:text-red-500', isSvg: true, svg: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 2-2 69.44 69.44 0 0 1 15 0 2 2 0 0 1 2 2 24.12 24.12 0 0 1 0 10 2 2 0 0 1-2 2 69.44 69.44 0 0 1-15 0 2 2 0 0 1-2-2z"/><polyline points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>' },
+                { id: 'website', url: 'https://pdk.jatengprov.go.id/', color: 'hover:text-sky-400', icon: 'globe' }
+            ],
+
+            // Main Links List (Service Cards)
+            links: [
+                { 
+                    title: "PPID DISDIK PROV JATENG", 
+                    desc: "Pejabat Pengelola Informasi dan Dokumentasi",
+                    url: "https://ppid-pdk.pentest.jatengprov.go.id/", 
+                    icon: "info", 
+                    accent: "sky" 
+                },
+                { 
+                    title: "Surat Edaran MPLS & Seragam", 
+                    desc: "Aturan MPLS dan Larangan Penjualan Seragam",
+                    url: "https://pdk.jatengprov.go.id/index.php/2025/07/08/surat-edaran-kegiatan-pembelajaran-dan-masa-pengenalan-lingkungan-sekolah-mpls-pada-satuan-pendidikan-sma-smk-dan-slb-di-provinsi-jawa-tengah-ta-2025-2026/", 
+                    icon: "file-text", 
+                    accent: "indigo" 
+                },
+                { 
+                    title: "Laporgub", 
+                    desc: "Layanan Aduan Langsung ke Gubernur",
+                    url: "https://laporgub.jatengprov.go.id/", 
+                    icon: "megaphone", 
+                    accent: "rose" 
+                },
+                { 
+                    title: "LAPOR SP4N", 
+                    desc: "Sistem Pengelolaan Pengaduan Pelayanan Publik",
+                    url: "https://sp4n.lapor.go.id/", 
+                    icon: "shield-alert", 
+                    accent: "orange" 
+                },
+                { 
+                    title: "Wistle Blowing Sistem (WBS)", 
+                    desc: "Sistem Pelaporan Pelanggaran Internal",
+                    url: "https://pdk.jatengprov.go.id/index.php/informasi/wbs/", 
+                    icon: "shield-check", 
+                    accent: "teal" 
+                }
+            ],
+
+            // Special Survey Section
+            surveys: {
+                label: "Survei Layanan Kami",
+                items: [
+                    { title: "Survei DIKSUS", url: "https://skema.jatengprov.go.id/skm/1255", icon: "clipboard-list" },
+                    { title: "Survei KETENAGAAN", url: "https://skema.jatengprov.go.id/skm/1257", icon: "users" },
+                    { title: "Survei BID SMA", url: "https://skema.jatengprov.go.id/skm/1253", icon: "school" },
+                    { title: "Survei BID SMK", url: "https://skema.jatengprov.go.id/skm/1254", icon: "briefcase" },
+                    { title: "Survei Kebudayaan", url: "https://skema.jatengprov.go.id/skm/1256", icon: "palmtree", fullWidth: true }
+                ]
+            },
+
+            footer: {
+                copyright: "© 2024 Dinas Pendidikan & Kebudayaan Provinsi Jawa Tengah",
+                tags: ["Premium", "Responsive", "Fast"]
+            }
+        };
+
+        // ==========================================
+        // UI CORE LOGIC (Don't change this unless you're a Dev)
+        // ==========================================
+
+        function renderApp() {
+            // 1. Render Profile
+            const profileHTML = `
+                <div class="w-32 h-32 md:w-36 md:h-36 mx-auto relative">
+                    <div class="w-full h-full bg-dark-muted rounded-full border-4 border-dark-slate flex items-center justify-center overflow-hidden glow-avatar">
+                        ${CONFIG.profile.logoImage 
+                            ? `<img src="${CONFIG.profile.logoImage}" class="w-full h-full object-cover">` 
+                            : `<i data-lucide="${CONFIG.profile.logoIcon}" class="w-14 h-14 text-accent-blue"></i>`}
+                    </div>
+                </div>
+                <div class="space-y-2">
+                    <h1 class="text-3xl md:text-4xl font-bold tracking-tight text-white">${CONFIG.profile.name}</h1>
+                    <p class="text-accent-blue font-medium tracking-widest uppercase text-sm">${CONFIG.profile.username}</p>
+                </div>
+                <div class="glass-card py-2 px-6 rounded-full inline-block backdrop-blur-md">
+                    <p class="text-slate-300 text-sm md:text-base font-light italic">${CONFIG.profile.bio}</p>
+                </div>
+            `;
+            document.getElementById('profile-section').innerHTML = profileHTML;
+
+            // 2. Render Social Media Icons
+            const socialsHTML = CONFIG.socials.map(s => `
+                <a href="${s.url}" target="_blank" rel="noopener noreferrer" class="group" title="${s.id.toUpperCase()}">
+                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl glass-card text-white ${s.color} transition-all shadow-[0_0_15px_rgba(255,255,255,0.05)]">
+                        ${s.isSvg ? s.svg : `<i data-lucide="${s.icon}" class="w-6 h-6"></i>`}
+                    </div>
+                </a>
+            `).join('');
+            document.getElementById('social-section').innerHTML = socialsHTML;
+
+            // 3. Render Link Cards
+            const accentColors = {
+                sky: 'bg-sky-500/10 text-sky-400 group-hover:bg-sky-500',
+                indigo: 'bg-indigo-500/10 text-indigo-400 group-hover:bg-indigo-500',
+                rose: 'bg-rose-500/10 text-rose-400 group-hover:bg-rose-500',
+                orange: 'bg-orange-500/10 text-orange-400 group-hover:bg-orange-500',
+                teal: 'bg-teal-500/10 text-teal-400 group-hover:bg-teal-500'
+            };
+
+            const linksHTML = CONFIG.links.map(l => `
+                <a href="${l.url}" target="_blank" rel="noopener noreferrer" class="link-card block w-full p-1 rounded-2xl glass-card group">
+                    <div class="shimmer"></div>
+                    <div class="relative p-4 md:p-5 flex items-center justify-between">
+                        <div class="flex items-center space-x-5">
+                            <div class="w-12 h-12 flex items-center justify-center rounded-xl transition-all duration-300 ${accentColors[l.accent]} group-hover:text-white">
+                                <i data-lucide="${l.icon}" class="w-6 h-6"></i>
+                            </div>
+                            <div class="text-left">
+                                <span class="block font-semibold text-slate-100 text-lg group-hover:text-white transition-colors">${l.title}</span>
+                                <span class="text-xs text-slate-400 hidden md:block">${l.desc}</span>
+                            </div>
+                        </div>
+                        <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-500 group-hover:text-white transition-all transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
+                    </div>
+                </a>
+            `).join('');
+
+            // 4. Render Survey Grid
+            const surveyLabel = `
+                <div class="pt-8 pb-4 text-center">
+                    <h2 class="text-xs font-bold uppercase tracking-[0.3em] text-slate-500 flex items-center justify-center gap-6">
+                        <span class="w-12 h-px bg-slate-800"></span>${CONFIG.surveys.label}<span class="w-12 h-px bg-slate-800"></span>
+                    </h2>
+                </div>
+            `;
+            const surveyGrid = `
+                <div class="grid grid-cols-2 gap-4">
+                    ${CONFIG.surveys.items.map(s => `
+                        <a href="${s.url}" target="_blank" rel="noopener noreferrer" class="link-card block p-4 rounded-xl glass-card group text-center space-y-3 ${s.fullWidth ? 'col-span-2' : ''}">
+                            <div class="shimmer"></div>
+                            <div class="w-10 h-10 mx-auto flex items-center justify-center bg-dark-muted text-accent-teal group-hover:text-white group-hover:bg-accent-teal transition-all rounded-lg">
+                                <i data-lucide="${s.icon}" class="w-5 h-5"></i>
+                            </div>
+                            <span class="block text-xs font-bold text-slate-400 group-hover:text-white uppercase tracking-wider">${s.title}</span>
+                        </a>
+                    `).join('')}
+                </div>
+            `;
+
+            document.getElementById('links-container').innerHTML = linksHTML + surveyLabel + surveyGrid;
+
+            // 5. Render Footer
+            const footerHTML = `
+                <div class="flex items-center justify-center space-x-3 opacity-30 mb-4">
+                    <span class="w-8 h-px bg-slate-700"></span><i data-lucide="heart" class="w-4 h-4 text-rose-500 fill-rose-500"></i><span class="w-8 h-px bg-slate-700"></span>
+                </div>
+                <p class="text-slate-500 text-xs font-medium">${CONFIG.footer.copyright}</p>
+                <div class="flex justify-center gap-4 mt-4 opacity-20 text-[9px] uppercase font-black tracking-widest">
+                    ${CONFIG.footer.tags.map(t => `<span>${t}</span>`).join('<div class="w-1 h-1 bg-slate-500 rounded-full my-auto"></div>')}
+                </div>
+            `;
+            document.getElementById('footer-section').innerHTML = footerHTML;
+
+            // Re-init Icons
+            lucide.createIcons();
+            
+            // Re-init GSAP for New Elements
+            initAnimations();
+        }
+
+        function initAnimations() {
+            const tl = gsap.timeline({ defaults: { ease: "power4.out" } });
+            tl.from("#profile-section > *", { duration: 1, y: 30, opacity: 0, stagger: 0.2 })
+              .from("#social-section > *", { duration: 0.8, scale: 0.5, opacity: 0, stagger: 0.1 }, "-=0.5")
+              .from(".link-card", { duration: 1, y: 20, opacity: 0, stagger: 0.08, clearProps: "all" }, "-=0.6");
+
+            // Parallax Mesh Background
+            document.addEventListener('mousemove', (e) => {
+                const x = (e.clientX / window.innerWidth - 0.5) * 50;
+                const y = (e.clientY / window.innerHeight - 0.5) * 50;
+                gsap.to("#bg-mesh", { duration: 2, x: x, y: y, ease: "power2.out" });
+            });
+
+            // Magnetic Cards for PC only
+            if (!/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+                document.querySelectorAll('.glass-card').forEach(card => {
+                    card.addEventListener('mousemove', (e) => {
+                        const rect = card.getBoundingClientRect();
+                        const x = (e.clientX - rect.left - rect.width/2) * 0.15;
+                        const y = (e.clientY - rect.top - rect.height/2) * 0.15;
+                        gsap.to(card, { duration: 0.5, x, y, rotateX: -y*0.3, rotateY: x*0.3, ease: "power2.out" });
+                    });
+                    card.addEventListener('mouseleave', () => {
+                        gsap.to(card, { duration: 0.6, x: 0, y: 0, rotateX: 0, rotateY: 0, ease: "elastic.out(1, 0.4)" });
+                    });
+                });
+            }
+        }
+
+        // Run Render
+        document.addEventListener('DOMContentLoaded', renderApp);
+    </script>
+</body>
+</html>
